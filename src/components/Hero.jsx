@@ -16,7 +16,7 @@ export const Hero = ({ onStartProject }) => {
             <div className="inline-flex items-center gap-2.5 rounded-full border border-emerald-200 bg-emerald-50 px-4 py-1.5">
               <span className="h-2 w-2 rounded-full bg-cyan-600" />
               <span className="font-mono text-xs font-semibold tracking-wider text-emerald-900 uppercase">
-                Code Nest Nepal Pvt. Ltd. · Est. 2019
+                Code Nest Nepal Pvt. Ltd. Est. 2019
               </span>
             </div>
 
