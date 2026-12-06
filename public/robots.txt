@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codenestnep.com.np/sitemap.xml
