@@ -21,13 +21,8 @@ export const Hero = ({ onStartProject }) => {
             </div>
 
             <h1 className="mt-6 font-display text-4xl font-extrabold tracking-tight text-slate-950 sm:text-5xl lg:text-[3.4rem] lg:leading-[1.1]">
-              Engineering{' '}
-              <span className="bg-gradient-to-r from-emerald-800 via-emerald-700 to-cyan-600 bg-clip-text text-transparent">
-                Resilient Software
-              </span>{' '}
-              &amp; Digital Platforms
-            </h1>
-
+  Engineering Resilient Software &amp; Digital Platforms
+</h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
               We partner with ambitious businesses, institutions, and startups across Nepal and
               beyond to craft custom websites, scalable SaaS products, enterprise ERPs, and
